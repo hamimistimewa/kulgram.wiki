@@ -4,6 +4,8 @@ Hai semua, perkenalkan nama saya Nur Hamim, saya salah satu anggota Group dari K
 
 Pada kesempatan kali ini saya akan sharing bagaimana cara membuat sebuat penyimpanan internal secara aman layaknya Google Drive atau Dropbox. 
 
+![mikirn apa](https://www.appletreebsd.com/wp-content/uploads/2018/08/Menghitung-cepat.jpg)
+
 Gambar diatas menggambarkan dimana Anda sedang berfikir dan mempunyai sebuah keinginan untuk menyimpan sebuah berkas atau data yang bersifat privasi maupun pribadi bahkan data - data penting perusahaan, pendidikan dan sebagainya secara aman di Cloud dan dapat dikelola secara mandiri, dan dapat dilakukan managenent  mulai dari user, group yang dapat mengakses penyimpanan tersebut dengan mudah dan fleksibel ?
 
 Jawaban yang tepat yaitu BISA !!! 
